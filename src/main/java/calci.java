@@ -1,6 +1,8 @@
 
 //package com.exam;
 
+package com.exam;
+
 import java.util.Scanner;
 
 public class calci {
@@ -25,6 +27,18 @@ public class calci {
         return a / b;
     }
 
+    // Intentional code-quality issues
+
+    private int number = 10;
+
+    public static void unusedMethod() {
+        int x = 100;
+    }
+
+    public static boolean check() {
+        return true;
+    }
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -43,3 +57,4 @@ public class calci {
         sc.close();
     }
 }
+
