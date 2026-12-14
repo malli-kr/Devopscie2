@@ -27,6 +27,7 @@ public class calci {
         return a / b;
     }
 
+    
     // Intentional code-quality issues
 
     private int number = 10;
