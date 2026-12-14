@@ -8,7 +8,7 @@ public class calciTest {
 
     @Test
     public void testAddition() {
-        assertEquals(50, calci.add(10, 20));
+        assertEquals(30, calci.add(10, 20));
     }
 
     @Test
