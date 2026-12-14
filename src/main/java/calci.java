@@ -1,11 +1,12 @@
 
 //package com.exam;
 
+
 package com.exam;
 
-import java.util.Scanner;
-
 public class calci {
+
+    private int unusedField = 50;
 
     public static int add(int a, int b) {
         return a + b;
@@ -21,19 +22,20 @@ public class calci {
 
     public static int divide(int a, int b) {
         if (b == 0) {
-            System.out.println("Cannot divide by zero");
             return 0;
         }
         return a / b;
     }
 
-    
-    // Intentional code-quality issues
+    public static void checkCodeQuality() {
 
-    private int number = 10;
+        int unusedVariable = 100;
 
-    public static void unusedMethod() {
-        int x = 100;
+        System.out.println("Checking code quality");
+
+        if (true) {
+            System.out.println("This condition is always true");
+        }
     }
 
     public static boolean check() {
@@ -42,20 +44,11 @@ public class calci {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        System.out.println("Addition: " + add(10, 20));
+        System.out.println("Subtraction: " + subtract(20, 10));
+        System.out.println("Multiplication: " + multiply(10, 20));
+        System.out.println("Division: " + divide(20, 10));
 
-        System.out.print("Enter first number: ");
-        int a = sc.nextInt();
-
-        System.out.print("Enter second number: ");
-        int b = sc.nextInt();
-
-        System.out.println("Addition: " + add(a, b));
-        System.out.println("Subtraction: " + subtract(a, b));
-        System.out.println("Multiplication: " + multiply(a, b));
-        System.out.println("Division: " + divide(a, b));
-
-        sc.close();
+        checkCodeQuality();
     }
 }
-
