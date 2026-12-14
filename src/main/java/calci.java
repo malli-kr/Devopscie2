@@ -37,6 +37,21 @@ public class calci {
             System.out.println("This condition is always true");
         }
     }
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if(number < 0){
+            return false;
+        }
+        else if(number > 0){
+            return true;
+        }
+        else {
+        	return false;
+        }
+        
+    }
+
 
     public static boolean check() {
         return true;
